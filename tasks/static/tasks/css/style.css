@@ -1,0 +1,293 @@
+/* Reset & Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #ffffff;
+    color: #212529;
+    line-height: 1.5;
+}
+
+/* Header & Navbar */
+.navbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #eaeaea;
+    width: 100%;
+}
+
+.nav-container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 18px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-brand {
+    font-size: 20px;
+    font-weight: 600;
+    color: #212529;
+    text-decoration: none;
+    letter-spacing: -0.2px;
+}
+
+.navbar-brand:hover {
+    color: #0d6efd;
+}
+
+/* Main Container */
+.container {
+    max-width: 960px;
+    margin: 36px auto;
+    padding: 0 24px;
+}
+
+.page-heading {
+    font-size: 24px;
+    font-weight: 600;
+    color: #212529;
+    margin-bottom: 24px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 7px 18px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 4px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    line-height: 1.4;
+    transition: background-color 0.15s ease-in-out, opacity 0.15s ease-in-out;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    color: #ffffff;
+}
+
+.btn-secondary:hover {
+    background-color: #5c636a;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    color: #212529;
+    padding: 5px 12px;
+    font-size: 13px;
+    margin-right: 4px;
+}
+
+.btn-warning:hover {
+    background-color: #e0a800;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    color: #ffffff;
+    padding: 5px 12px;
+    font-size: 13px;
+}
+
+.btn-danger:hover {
+    background-color: #bb2d3b;
+}
+
+/* Tasks Table */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.task-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.task-table th {
+    text-align: left;
+    padding: 12px 14px;
+    font-weight: 600;
+    color: #333333;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.task-table td {
+    padding: 14px 14px;
+    border-bottom: 1px solid #f1f3f5;
+    vertical-align: middle;
+}
+
+.col-title { width: 25%; }
+.col-desc { width: 35%; }
+.col-done { width: 10%; }
+.col-created { width: 15%; }
+.col-actions { width: 15%; }
+
+.text-center {
+    text-align: center;
+}
+
+.text-muted {
+    color: #6c757d;
+}
+
+/* Task Completion & Distinctions */
+.task-row-completed {
+    background-color: #fafbfc;
+}
+
+.strikethrough {
+    text-decoration: line-through;
+}
+
+/* Done Checkbox Toggle Button */
+.status-toggle {
+    width: 20px;
+    height: 20px;
+    border-radius: 3px;
+    border: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+    color: #ffffff;
+    transition: transform 0.1s ease-in-out;
+}
+
+.status-toggle:hover {
+    transform: scale(1.1);
+}
+
+.status-done {
+    background-color: #198754;
+}
+
+.status-pending {
+    background-color: #ffffff;
+    border: 2px solid #adb5bd;
+}
+
+.status-pending:hover {
+    border-color: #198754;
+    background-color: #e8f5e9;
+}
+
+/* Empty State */
+.empty-state-cell {
+    padding: 0 !important;
+    border: none !important;
+}
+
+.empty-state-box {
+    background-color: #f1f3f5;
+    color: #495057;
+    padding: 14px 18px;
+    margin-top: 6px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Forms */
+.form-section {
+    max-width: 650px;
+}
+
+.task-form {
+    margin-top: 10px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #212529;
+    margin-bottom: 6px;
+}
+
+.form-input {
+    width: 100%;
+    padding: 9px 12px;
+    font-size: 14px;
+    color: #212529;
+    background-color: #ffffff;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    outline: none;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.form-input:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+.form-textarea {
+    resize: vertical;
+    font-family: inherit;
+    min-height: 80px;
+}
+
+.form-check {
+    display: flex;
+    align-items: center;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.form-checkbox {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 8px;
+    margin-top: 24px;
+}
+
+.inline-form {
+    display: inline;
+    margin: 0;
+    padding: 0;
+}
+
+.task-actions {
+    white-space: nowrap;
+}
+
+.field-error {
+    color: #dc3545;
+    font-size: 12px;
+    margin-top: 4px;
+}
